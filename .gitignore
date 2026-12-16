@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+.env
+.env.*
+*.log
+design/reference
+
+.vercel
+
+design/shots
+.serverpid
+.assetpid
+
+tsconfig.tsbuildinfo
+
+data/diff-report.json

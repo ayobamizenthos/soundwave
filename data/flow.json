@@ -1,0 +1,3408 @@
+{
+  "1:1192": {
+    "hotspots": [],
+    "timer": null
+  },
+  "1:1297": {
+    "hotspots": [],
+    "timer": {
+      "after": 3000,
+      "destination": "1:1315"
+    }
+  },
+  "1:1315": {
+    "hotspots": [
+      {
+        "id": "1:1336",
+        "x": 22,
+        "y": 732,
+        "w": 345,
+        "h": 40,
+        "destination": "1:1337",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:1337": {
+    "hotspots": [
+      {
+        "id": "1:1338",
+        "x": 16,
+        "y": 69,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1315",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:1356;8931:42734",
+        "x": 327,
+        "y": 403.239990234375,
+        "w": 24,
+        "h": 24,
+        "destination": "1:1361",
+        "back": false,
+        "url": null,
+        "reveal": true
+      },
+      {
+        "id": "sign-in",
+        "x": 16,
+        "y": 723,
+        "w": 343,
+        "h": 40,
+        "destination": "1:1438",
+        "back": false,
+        "url": null,
+        "requireInputs": true
+      }
+    ],
+    "timer": null
+  },
+  "1:1361": {
+    "hotspots": [
+      {
+        "id": "1:1362",
+        "x": 16,
+        "y": 69,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1315",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:1380;8931:42734",
+        "x": 327,
+        "y": 403.239990234375,
+        "w": 24,
+        "h": 24,
+        "destination": "1:1361",
+        "back": false,
+        "url": null,
+        "reveal": true
+      },
+      {
+        "id": "1:1381",
+        "x": 20,
+        "y": 723.239990234375,
+        "w": 343,
+        "h": 40,
+        "destination": "1:1438",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:1385": {
+    "hotspots": [
+      {
+        "id": "1:1386",
+        "x": 16,
+        "y": 69,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1315",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:1404;8931:42734",
+        "x": 327,
+        "y": 403.239990234375,
+        "w": 24,
+        "h": 24,
+        "destination": "1:1361",
+        "back": false,
+        "url": null,
+        "reveal": true
+      }
+    ],
+    "timer": null
+  },
+  "1:1410": {
+    "hotspots": [
+      {
+        "id": "1:1411",
+        "x": 16,
+        "y": 69,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1315",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:1429;8931:42734",
+        "x": 327,
+        "y": 403.239990234375,
+        "w": 24,
+        "h": 24,
+        "destination": "1:1361",
+        "back": false,
+        "url": null,
+        "reveal": true
+      }
+    ],
+    "timer": null
+  },
+  "1:1438": {
+    "hotspots": [],
+    "timer": {
+      "after": 2000,
+      "destination": "1:4071"
+    }
+  },
+  "1:1445": {
+    "hotspots": [
+      {
+        "id": "1:1447",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "I1:1458;8931:42678",
+        "x": 15.5,
+        "y": 236,
+        "w": 343,
+        "h": 40,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "overlay": {
+          "w": 286,
+          "h": 240,
+          "x": 15.000200271606445,
+          "y": 276.00007247924805,
+          "rows": [
+            {
+              "x": 0,
+              "y": 0,
+              "w": 286,
+              "h": 40,
+              "text": "Suspected Infectious Disease Concern",
+              "nodes": [
+                {
+                  "kind": "box",
+                  "id": "1:1566",
+                  "x": 0,
+                  "y": 0,
+                  "w": 286,
+                  "h": 40,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "blend": null,
+                  "background": "rgb(252, 252, 252)",
+                  "radius": "10px 10px 0px 0px",
+                  "ellipse": false,
+                  "stroke": null,
+                  "shadow": null,
+                  "filter": null,
+                  "backdrop": null,
+                  "clip": null
+                },
+                {
+                  "kind": "text",
+                  "id": "1:1567",
+                  "x": 16,
+                  "y": 11.5,
+                  "w": 233,
+                  "h": 17,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "text": {
+                    "value": "Suspected Infectious Disease Concern",
+                    "font": "Lato",
+                    "weight": 400,
+                    "italic": false,
+                    "size": 14,
+                    "lineHeight": 16.80000114440918,
+                    "letterSpacing": 0,
+                    "align": "left",
+                    "valign": "top",
+                    "color": "rgb(87, 87, 87)",
+                    "textCase": null,
+                    "decoration": null,
+                    "paragraphSpacing": 0,
+                    "paragraphIndent": 0,
+                    "shadow": null
+                  },
+                  "clip": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 286,
+                    "h": 40
+                  }
+                }
+              ]
+            },
+            {
+              "x": 0,
+              "y": 40,
+              "w": 286,
+              "h": 40,
+              "text": "Screening Follow-up",
+              "nodes": [
+                {
+                  "kind": "box",
+                  "id": "1:1568",
+                  "x": 0,
+                  "y": 0,
+                  "w": 286,
+                  "h": 40,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "blend": null,
+                  "background": "rgb(252, 252, 252)",
+                  "radius": null,
+                  "ellipse": false,
+                  "stroke": null,
+                  "shadow": null,
+                  "filter": null,
+                  "backdrop": null,
+                  "clip": null
+                },
+                {
+                  "kind": "text",
+                  "id": "1:1569",
+                  "x": 16,
+                  "y": 11.5,
+                  "w": 125,
+                  "h": 17,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "text": {
+                    "value": "Screening Follow-up",
+                    "font": "Lato",
+                    "weight": 400,
+                    "italic": false,
+                    "size": 14,
+                    "lineHeight": 16.80000114440918,
+                    "letterSpacing": 0,
+                    "align": "left",
+                    "valign": "top",
+                    "color": "rgb(87, 87, 87)",
+                    "textCase": null,
+                    "decoration": null,
+                    "paragraphSpacing": 0,
+                    "paragraphIndent": 0,
+                    "shadow": null
+                  },
+                  "clip": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 286,
+                    "h": 40
+                  }
+                }
+              ]
+            },
+            {
+              "x": 0,
+              "y": 80,
+              "w": 286,
+              "h": 40,
+              "text": "Unusual Illness Observation",
+              "nodes": [
+                {
+                  "kind": "box",
+                  "id": "1:1570",
+                  "x": 0,
+                  "y": 0,
+                  "w": 286,
+                  "h": 40,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "blend": null,
+                  "background": "rgb(252, 252, 252)",
+                  "radius": null,
+                  "ellipse": false,
+                  "stroke": null,
+                  "shadow": null,
+                  "filter": null,
+                  "backdrop": null,
+                  "clip": null
+                },
+                {
+                  "kind": "text",
+                  "id": "1:1571",
+                  "x": 16,
+                  "y": 11.5,
+                  "w": 172,
+                  "h": 17,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "text": {
+                    "value": "Unusual Illness Observation",
+                    "font": "Lato",
+                    "weight": 400,
+                    "italic": false,
+                    "size": 14,
+                    "lineHeight": 16.80000114440918,
+                    "letterSpacing": 0,
+                    "align": "left",
+                    "valign": "top",
+                    "color": "rgb(87, 87, 87)",
+                    "textCase": null,
+                    "decoration": null,
+                    "paragraphSpacing": 0,
+                    "paragraphIndent": 0,
+                    "shadow": null
+                  },
+                  "clip": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 286,
+                    "h": 40
+                  }
+                }
+              ]
+            },
+            {
+              "x": 0,
+              "y": 120,
+              "w": 286,
+              "h": 40,
+              "text": "Screening Compliance Concern",
+              "nodes": [
+                {
+                  "kind": "box",
+                  "id": "1:1572",
+                  "x": 0,
+                  "y": 0,
+                  "w": 286,
+                  "h": 40,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "blend": null,
+                  "background": "rgb(252, 252, 252)",
+                  "radius": null,
+                  "ellipse": false,
+                  "stroke": null,
+                  "shadow": null,
+                  "filter": null,
+                  "backdrop": null,
+                  "clip": null
+                },
+                {
+                  "kind": "text",
+                  "id": "1:1573",
+                  "x": 16,
+                  "y": 11.5,
+                  "w": 191,
+                  "h": 17,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "text": {
+                    "value": "Screening Compliance Concern",
+                    "font": "Lato",
+                    "weight": 400,
+                    "italic": false,
+                    "size": 14,
+                    "lineHeight": 16.80000114440918,
+                    "letterSpacing": 0,
+                    "align": "left",
+                    "valign": "top",
+                    "color": "rgb(87, 87, 87)",
+                    "textCase": null,
+                    "decoration": null,
+                    "paragraphSpacing": 0,
+                    "paragraphIndent": 0,
+                    "shadow": null
+                  },
+                  "clip": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 286,
+                    "h": 40
+                  }
+                }
+              ]
+            },
+            {
+              "x": 0,
+              "y": 160,
+              "w": 286,
+              "h": 40,
+              "text": "Crowd / Queue Health Concern",
+              "nodes": [
+                {
+                  "kind": "box",
+                  "id": "1:1574",
+                  "x": 0,
+                  "y": 0,
+                  "w": 286,
+                  "h": 40,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "blend": null,
+                  "background": "rgb(252, 252, 252)",
+                  "radius": null,
+                  "ellipse": false,
+                  "stroke": null,
+                  "shadow": null,
+                  "filter": null,
+                  "backdrop": null,
+                  "clip": null
+                },
+                {
+                  "kind": "text",
+                  "id": "1:1575",
+                  "x": 16,
+                  "y": 11.5,
+                  "w": 194,
+                  "h": 17,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "text": {
+                    "value": "Crowd / Queue Health Concern",
+                    "font": "Lato",
+                    "weight": 400,
+                    "italic": false,
+                    "size": 14,
+                    "lineHeight": 16.80000114440918,
+                    "letterSpacing": 0,
+                    "align": "left",
+                    "valign": "top",
+                    "color": "rgb(87, 87, 87)",
+                    "textCase": null,
+                    "decoration": null,
+                    "paragraphSpacing": 0,
+                    "paragraphIndent": 0,
+                    "shadow": null
+                  },
+                  "clip": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 286,
+                    "h": 40
+                  }
+                }
+              ]
+            },
+            {
+              "x": 0,
+              "y": 200,
+              "w": 286,
+              "h": 40,
+              "text": "Other Incident",
+              "nodes": [
+                {
+                  "kind": "box",
+                  "id": "1:1576",
+                  "x": 0,
+                  "y": 0,
+                  "w": 286,
+                  "h": 40,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "blend": null,
+                  "background": "rgb(252, 252, 252)",
+                  "radius": "0px 0px 10px 10px",
+                  "ellipse": false,
+                  "stroke": null,
+                  "shadow": null,
+                  "filter": null,
+                  "backdrop": null,
+                  "clip": null
+                },
+                {
+                  "kind": "text",
+                  "id": "1:1577",
+                  "x": 16,
+                  "y": 11.5,
+                  "w": 91,
+                  "h": 17,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "text": {
+                    "value": "Other Incident",
+                    "font": "Lato",
+                    "weight": 400,
+                    "italic": false,
+                    "size": 14,
+                    "lineHeight": 16.80000114440918,
+                    "letterSpacing": 0,
+                    "align": "left",
+                    "valign": "top",
+                    "color": "rgb(87, 87, 87)",
+                    "textCase": null,
+                    "decoration": null,
+                    "paragraphSpacing": 0,
+                    "paragraphIndent": 0,
+                    "shadow": null
+                  },
+                  "clip": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 286,
+                    "h": 40
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "1:1462",
+        "x": 15.5,
+        "y": 321,
+        "w": 73,
+        "h": 40,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "toggle": true
+      },
+      {
+        "id": "1:1464",
+        "x": 97.5,
+        "y": 321,
+        "w": 81,
+        "h": 40,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "toggle": true
+      },
+      {
+        "id": "1:1466",
+        "x": 187.5,
+        "y": 321,
+        "w": 65,
+        "h": 40,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "toggle": true
+      },
+      {
+        "id": "1:1468",
+        "x": 261.5,
+        "y": 321,
+        "w": 96,
+        "h": 40,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "toggle": true
+      },
+      {
+        "id": "1:1476",
+        "x": 15,
+        "y": 710,
+        "w": 345,
+        "h": 40,
+        "destination": "1:1480",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:1480": {
+    "hotspots": [
+      {
+        "id": "1:1482",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1445",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1512",
+        "x": 15,
+        "y": 710,
+        "w": 345,
+        "h": 40,
+        "destination": "1:1516",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "select-airport",
+        "x": 16,
+        "y": 236,
+        "w": 343,
+        "h": 40,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "select": "airport"
+      },
+      {
+        "id": "select-terminal",
+        "x": 16,
+        "y": 321,
+        "w": 343,
+        "h": 40,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "select": "terminal"
+      }
+    ],
+    "timer": null
+  },
+  "1:1516": {
+    "hotspots": [
+      {
+        "id": "1:1518",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1480",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1543",
+        "x": 15,
+        "y": 710,
+        "w": 345,
+        "h": 40,
+        "destination": "1:1548",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:1548": {
+    "hotspots": [
+      {
+        "id": "1:1550",
+        "x": 15,
+        "y": 677,
+        "w": 345,
+        "h": 40,
+        "destination": "1:1516",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": {
+      "after": 2000,
+      "destination": "1:1554"
+    }
+  },
+  "1:1554": {
+    "hotspots": [],
+    "timer": {
+      "after": 1800,
+      "destination": "1:1734"
+    }
+  },
+  "1:1588": {
+    "hotspots": [
+      {
+        "id": "1:1593",
+        "x": 322,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1600",
+        "x": 134,
+        "y": 128.5,
+        "w": 119,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "Under Review"
+      },
+      {
+        "id": "1:1602",
+        "x": 253,
+        "y": 128.5,
+        "w": 106,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "Closed"
+      },
+      {
+        "id": "1:1605",
+        "x": 16,
+        "y": 185,
+        "w": 346,
+        "h": 189,
+        "destination": "1:3293",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1623",
+        "x": 29,
+        "y": 317,
+        "w": 309,
+        "h": 40,
+        "destination": "1:1685",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1624",
+        "x": 16,
+        "y": 390,
+        "w": 346,
+        "h": 189,
+        "destination": "1:3293",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1642",
+        "x": 29,
+        "y": 522,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1643",
+        "x": 16,
+        "y": 595,
+        "w": 346,
+        "h": 189,
+        "destination": "1:3293",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1661",
+        "x": 29,
+        "y": 727,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1662",
+        "x": 16,
+        "y": 800,
+        "w": 346,
+        "h": 189,
+        "destination": "1:3293",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1680",
+        "x": 29,
+        "y": 932,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:1681;1:4348",
+        "x": 28.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:4071",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:1681;1:4351",
+        "x": 76.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2646",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:1681;1:4361",
+        "x": 180.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:1681;1:4366",
+        "x": 239,
+        "y": 706,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      }
+    ],
+    "timer": null
+  },
+  "1:1685": {
+    "hotspots": [
+      {
+        "id": "1:1687",
+        "x": 16,
+        "y": 69,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:1721",
+        "x": 108,
+        "y": 657,
+        "w": 20,
+        "h": 20,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1725",
+        "x": 233,
+        "y": 657,
+        "w": 20,
+        "h": 20,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:1734": {
+    "hotspots": [
+      {
+        "id": "1:1739",
+        "x": 322,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1744",
+        "x": 17,
+        "y": 128.5,
+        "w": 117,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "All"
+      },
+      {
+        "id": "1:1746",
+        "x": 134,
+        "y": 126.5,
+        "w": 119,
+        "h": 43,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "Under Review"
+      },
+      {
+        "id": "1:1748",
+        "x": 253,
+        "y": 128.5,
+        "w": 106,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "Closed"
+      },
+      {
+        "id": "1:1751",
+        "x": 16,
+        "y": 185,
+        "w": 346,
+        "h": 189,
+        "destination": "1:3293",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1769",
+        "x": 29,
+        "y": 317,
+        "w": 309,
+        "h": 40,
+        "destination": "1:1685",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1770",
+        "x": 16,
+        "y": 390,
+        "w": 346,
+        "h": 189,
+        "destination": "1:3293",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1788",
+        "x": 29,
+        "y": 522,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:1789;1:4348",
+        "x": 28.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:4071",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:1789;1:4351",
+        "x": 76.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2646",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:1789;1:4361",
+        "x": 180.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:1789;1:4366",
+        "x": 239,
+        "y": 706,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      }
+    ],
+    "timer": null
+  },
+  "1:1793": {
+    "hotspots": [
+      {
+        "id": "1:1798",
+        "x": 322,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1803",
+        "x": 17,
+        "y": 128.5,
+        "w": 117,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "All"
+      },
+      {
+        "id": "1:1805",
+        "x": 134,
+        "y": 128.5,
+        "w": 119,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "Under Review"
+      },
+      {
+        "id": "1:1810",
+        "x": 16,
+        "y": 185,
+        "w": 346,
+        "h": 189,
+        "destination": "1:3293",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1828",
+        "x": 29,
+        "y": 317,
+        "w": 309,
+        "h": 40,
+        "destination": "1:1685",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1829",
+        "x": 16,
+        "y": 390,
+        "w": 346,
+        "h": 189,
+        "destination": "1:3293",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1847",
+        "x": 29,
+        "y": 522,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:1848;1:4348",
+        "x": 28.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:4071",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:1848;1:4351",
+        "x": 76.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2646",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:1848;1:4361",
+        "x": 180.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:1848;1:4366",
+        "x": 239,
+        "y": 706,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      }
+    ],
+    "timer": null
+  },
+  "1:1853": {
+    "hotspots": [
+      {
+        "id": "1:1855",
+        "x": 16,
+        "y": 69,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:1858",
+        "x": 286,
+        "y": 78,
+        "w": 73,
+        "h": 22,
+        "destination": "1:2646",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1863",
+        "x": 128,
+        "y": 301.80078125,
+        "w": 33.599220275878906,
+        "h": 52.19921875,
+        "destination": "1:1961",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1944",
+        "x": 133,
+        "y": 121,
+        "w": 110,
+        "h": 39,
+        "destination": "1:2095",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1951",
+        "x": 253,
+        "y": 121,
+        "w": 106,
+        "h": 39,
+        "destination": "1:2170",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:1961": {
+    "hotspots": [
+      {
+        "id": "1:1963",
+        "x": 16,
+        "y": 69,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:1966",
+        "x": 286,
+        "y": 78,
+        "w": 73,
+        "h": 22,
+        "destination": "1:2646",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:1968",
+        "x": -15,
+        "y": 174,
+        "w": 405,
+        "h": 726,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2052",
+        "x": 133,
+        "y": 121,
+        "w": 110,
+        "h": 39,
+        "destination": "1:2095",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2059",
+        "x": 253,
+        "y": 121,
+        "w": 106,
+        "h": 39,
+        "destination": "1:2170",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2071",
+        "x": 340,
+        "y": 536,
+        "w": 20,
+        "h": 20,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2075",
+        "x": 34,
+        "y": 696,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3335",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:2095": {
+    "hotspots": [
+      {
+        "id": "1:2097",
+        "x": 16,
+        "y": 69,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:2100",
+        "x": 286,
+        "y": 78,
+        "w": 73,
+        "h": 22,
+        "destination": "1:2646",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2147",
+        "x": 16,
+        "y": 121,
+        "w": 107,
+        "h": 39,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2160",
+        "x": 253,
+        "y": 121,
+        "w": 106,
+        "h": 39,
+        "destination": "1:2170",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:2170": {
+    "hotspots": [
+      {
+        "id": "1:2172",
+        "x": 16,
+        "y": 69,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:2175",
+        "x": 286,
+        "y": 78,
+        "w": 73,
+        "h": 22,
+        "destination": "1:2646",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2222",
+        "x": 16,
+        "y": 121,
+        "w": 107,
+        "h": 39,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2228",
+        "x": 133,
+        "y": 121,
+        "w": 110,
+        "h": 39,
+        "destination": "1:2095",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:2246": {
+    "hotspots": [
+      {
+        "id": "1:2248",
+        "x": 16,
+        "y": 69,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:2337": {
+    "hotspots": [
+      {
+        "id": "1:2341",
+        "x": 319,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:2385;1:4373",
+        "x": 28.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:4071",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2385;1:4376",
+        "x": 76.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2646",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2385;1:4382",
+        "x": 124.5,
+        "y": 719,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1588",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2385;1:4391",
+        "x": 239,
+        "y": 706,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "manual-1:2337-5",
+        "destination": null,
+        "back": false,
+        "url": null,
+        "x": 16,
+        "y": 588,
+        "w": 343,
+        "h": 44,
+        "signOut": true
+      }
+    ],
+    "timer": null
+  },
+  "1:2413": {
+    "hotspots": [
+      {
+        "id": "1:2414",
+        "x": 0,
+        "y": 0,
+        "w": 375,
+        "h": 148,
+        "destination": "1:4071",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2426",
+        "x": 319,
+        "y": 74.5,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2446",
+        "x": 197,
+        "y": 207,
+        "w": 165,
+        "h": 52,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2458",
+        "x": 34,
+        "y": 438,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:2539;1:4302",
+        "x": 84.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2646",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2539;1:4308",
+        "x": 132.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1588",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2539;1:4311",
+        "x": 180.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2539;1:4316",
+        "x": 239,
+        "y": 707,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "manual-1:2413-8",
+        "destination": "1:2246",
+        "back": false,
+        "url": null,
+        "x": 311,
+        "y": 270,
+        "w": 48,
+        "h": 38
+      },
+      {
+        "id": "manual-1:2413-9",
+        "destination": "1:3245",
+        "back": false,
+        "url": null,
+        "x": 34,
+        "y": 638,
+        "w": 309,
+        "h": 40
+      }
+    ],
+    "timer": null
+  },
+  "1:2543": {
+    "hotspots": [
+      {
+        "id": "1:2554",
+        "x": 319,
+        "y": 74.5,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2574",
+        "x": 197,
+        "y": 207,
+        "w": 165,
+        "h": 52,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:2630;1:4302",
+        "x": 84.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2646",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2630;1:4308",
+        "x": 132.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1588",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2630;1:4311",
+        "x": 180.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2630;1:4316",
+        "x": 239,
+        "y": 707,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "manual-1:2543-6",
+        "destination": "1:2246",
+        "back": false,
+        "url": null,
+        "x": 311,
+        "y": 270,
+        "w": 48,
+        "h": 38
+      },
+      {
+        "id": "manual-1:2543-7",
+        "destination": "1:1588",
+        "back": false,
+        "url": null,
+        "x": 311,
+        "y": 484,
+        "w": 48,
+        "h": 38
+      }
+    ],
+    "timer": null
+  },
+  "1:2646": {
+    "hotspots": [
+      {
+        "id": "1:2650",
+        "x": 319,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2658",
+        "x": 194,
+        "y": 124,
+        "w": 166,
+        "h": 40,
+        "destination": "1:2736",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2665",
+        "x": 278,
+        "y": 190,
+        "w": 73,
+        "h": 22,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2670",
+        "x": 130,
+        "y": 229,
+        "w": 110,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "Pending"
+      },
+      {
+        "id": "1:2672",
+        "x": 250,
+        "y": 229,
+        "w": 110,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "Verified"
+      },
+      {
+        "id": "1:2677",
+        "x": 31,
+        "y": 410,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2715",
+        "x": 31,
+        "y": 796,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:2732;1:4323",
+        "x": 28.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:4071",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2732;1:4333",
+        "x": 132.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1588",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2732;1:4336",
+        "x": 180.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2732;1:4341",
+        "x": 239,
+        "y": 707,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "manual-1:2646-11",
+        "destination": "1:3245",
+        "back": false,
+        "url": null,
+        "x": 31,
+        "y": 596,
+        "w": 309,
+        "h": 40
+      }
+    ],
+    "timer": null
+  },
+  "1:2736": {
+    "hotspots": [
+      {
+        "id": "1:2740",
+        "x": 319,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2746",
+        "x": 14,
+        "y": 124,
+        "w": 177,
+        "h": 40,
+        "destination": "1:2646",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2755",
+        "x": 278,
+        "y": 190,
+        "w": 73,
+        "h": 22,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2761",
+        "x": 130,
+        "y": 229,
+        "w": 110,
+        "h": 39,
+        "destination": "1:2833",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2763",
+        "x": 250,
+        "y": 229,
+        "w": 110,
+        "h": 39,
+        "destination": "1:2947",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2770",
+        "x": 14,
+        "y": 316,
+        "w": 345,
+        "h": 93,
+        "destination": "1:3293",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:2829;1:4323",
+        "x": 28.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:4071",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2829;1:4333",
+        "x": 132.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1588",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2829;1:4336",
+        "x": 180.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2829;1:4341",
+        "x": 239,
+        "y": 707,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      }
+    ],
+    "timer": null
+  },
+  "1:2833": {
+    "hotspots": [
+      {
+        "id": "1:2837",
+        "x": 319,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2843",
+        "x": 14,
+        "y": 124,
+        "w": 177,
+        "h": 40,
+        "destination": "1:2646",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2852",
+        "x": 278,
+        "y": 190,
+        "w": 73,
+        "h": 22,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2855",
+        "x": 13,
+        "y": 229,
+        "w": 107,
+        "h": 39,
+        "destination": "1:2736",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2859",
+        "x": 250,
+        "y": 229,
+        "w": 110,
+        "h": 39,
+        "destination": "1:2947",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2861",
+        "x": 14,
+        "y": 284,
+        "w": 345,
+        "h": 93,
+        "destination": "1:4212",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:2881;1:4323",
+        "x": 28.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:4071",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2881;1:4333",
+        "x": 132.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1588",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2881;1:4336",
+        "x": 180.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:2881;1:4341",
+        "x": 239,
+        "y": 707,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      }
+    ],
+    "timer": null
+  },
+  "1:2885": {
+    "hotspots": [
+      {
+        "id": "1:2889",
+        "x": 319,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2895",
+        "x": 14,
+        "y": 124,
+        "w": 177,
+        "h": 40,
+        "destination": "1:2646",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2905",
+        "x": 13,
+        "y": 229,
+        "w": 107,
+        "h": 39,
+        "destination": "1:2736",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2909",
+        "x": 250,
+        "y": 229,
+        "w": 110,
+        "h": 39,
+        "destination": "1:2947",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2937",
+        "x": 340,
+        "y": 407,
+        "w": 20,
+        "h": 20,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2943",
+        "x": 16,
+        "y": 640,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3597",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:2947": {
+    "hotspots": [
+      {
+        "id": "1:2951",
+        "x": 319,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2957",
+        "x": 17,
+        "y": 124,
+        "w": 177,
+        "h": 40,
+        "destination": "1:2646",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2966",
+        "x": 281,
+        "y": 190,
+        "w": 73,
+        "h": 22,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2969",
+        "x": 16,
+        "y": 229,
+        "w": 107,
+        "h": 39,
+        "destination": "1:2736",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:2971",
+        "x": 133,
+        "y": 229,
+        "w": 110,
+        "h": 39,
+        "destination": "1:2833",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:3078;1:4323",
+        "x": 28.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:4071",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:3078;1:4333",
+        "x": 132.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1588",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:3078;1:4336",
+        "x": 180.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:3078;1:4341",
+        "x": 239,
+        "y": 707,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      }
+    ],
+    "timer": null
+  },
+  "1:3084": {
+    "hotspots": [
+      {
+        "id": "1:3088",
+        "x": 319,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3096",
+        "x": 194,
+        "y": 124,
+        "w": 166,
+        "h": 40,
+        "destination": "1:2736",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3103",
+        "x": 278,
+        "y": 190,
+        "w": 73,
+        "h": 22,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3106",
+        "x": 13,
+        "y": 229,
+        "w": 107,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "All"
+      },
+      {
+        "id": "1:3110",
+        "x": 250,
+        "y": 229,
+        "w": 110,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "Verified"
+      },
+      {
+        "id": "1:3115",
+        "x": 31,
+        "y": 410,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3335",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3134",
+        "x": 31,
+        "y": 603,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:3151;1:4323",
+        "x": 28.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:4071",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:3151;1:4333",
+        "x": 132.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1588",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:3151;1:4336",
+        "x": 180.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:3151;1:4341",
+        "x": 239,
+        "y": 707,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      }
+    ],
+    "timer": null
+  },
+  "1:3155": {
+    "hotspots": [
+      {
+        "id": "1:3159",
+        "x": 319,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3167",
+        "x": 194,
+        "y": 124,
+        "w": 166,
+        "h": 40,
+        "destination": "1:2736",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3174",
+        "x": 278,
+        "y": 190,
+        "w": 73,
+        "h": 22,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3177",
+        "x": 13,
+        "y": 229,
+        "w": 107,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "All"
+      },
+      {
+        "id": "1:3179",
+        "x": 130,
+        "y": 229,
+        "w": 110,
+        "h": 39,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "filter": "Pending"
+      },
+      {
+        "id": "1:3186",
+        "x": 31,
+        "y": 410,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3383",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3224",
+        "x": 31,
+        "y": 796,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:3241;1:4323",
+        "x": 28.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:4071",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:3241;1:4333",
+        "x": 132.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1588",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:3241;1:4336",
+        "x": 180.5,
+        "y": 720,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:3241;1:4341",
+        "x": 239,
+        "y": 707,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "manual-1:3155-11",
+        "destination": "1:3245",
+        "back": false,
+        "url": null,
+        "x": 31,
+        "y": 596,
+        "w": 309,
+        "h": 40
+      }
+    ],
+    "timer": null
+  },
+  "1:3245": {
+    "hotspots": [
+      {
+        "id": "1:3246",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:3289",
+        "x": 18,
+        "y": 734,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3433",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:3293": {
+    "hotspots": [
+      {
+        "id": "1:3295",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:3331",
+        "x": 18,
+        "y": 734,
+        "w": 344,
+        "h": 40,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "overlay": {
+          "w": 343,
+          "h": 81,
+          "x": 15.998674392700195,
+          "y": 471.00006103515625,
+          "rows": [
+            {
+              "x": 20,
+              "y": 24,
+              "w": 270,
+              "h": 33,
+              "text": "Tasked has moved to In Progress",
+              "nodes": [
+                {
+                  "kind": "asset",
+                  "id": "1:4209",
+                  "x": 3.4296875,
+                  "y": 3.4373779296875,
+                  "w": 26.125015258789062,
+                  "h": 26.125,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "file": "vec-1-4209.svg",
+                  "fit": "fill",
+                  "radius": null,
+                  "shadow": null,
+                  "clip": null
+                },
+                {
+                  "kind": "asset",
+                  "id": "1:4210",
+                  "x": 10.98828125,
+                  "y": 12.375,
+                  "w": 11.00001335144043,
+                  "h": 8.25,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "file": "vec-1-4210.svg",
+                  "fit": "fill",
+                  "radius": null,
+                  "shadow": null,
+                  "clip": null
+                },
+                {
+                  "kind": "text",
+                  "id": "1:4211",
+                  "x": 44,
+                  "y": 7,
+                  "w": 228,
+                  "h": 19,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "text": {
+                    "value": "Tasked has moved to In Progress",
+                    "font": "Lato",
+                    "weight": 400,
+                    "italic": false,
+                    "size": 16,
+                    "lineHeight": 19.200000762939453,
+                    "letterSpacing": 0,
+                    "align": "center",
+                    "valign": "top",
+                    "color": "rgb(61, 61, 61)",
+                    "textCase": null,
+                    "decoration": null,
+                    "paragraphSpacing": 0,
+                    "paragraphIndent": 0,
+                    "shadow": null
+                  },
+                  "clip": null
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "timer": null
+  },
+  "1:3335": {
+    "hotspots": [
+      {
+        "id": "1:3336",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:3379",
+        "x": 18,
+        "y": 734,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3433",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:3383": {
+    "hotspots": [
+      {
+        "id": "1:3384",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:3433": {
+    "hotspots": [
+      {
+        "id": "1:3437",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:3448",
+        "x": 16,
+        "y": 206,
+        "w": 343,
+        "h": 55,
+        "destination": "1:4040",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3451",
+        "x": 16,
+        "y": 280,
+        "w": 343,
+        "h": 55,
+        "destination": "1:3461",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3454",
+        "x": 16,
+        "y": 354,
+        "w": 343,
+        "h": 55,
+        "destination": "1:3461",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3457",
+        "x": 16,
+        "y": 715,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:3461": {
+    "hotspots": [
+      {
+        "id": "1:3465",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:3476",
+        "x": 16,
+        "y": 206,
+        "w": 343,
+        "h": 55,
+        "destination": "1:4040",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3480",
+        "x": 16,
+        "y": 280,
+        "w": 343,
+        "h": 55,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "choice": true,
+        "choiceMark": {
+          "x": 33,
+          "y": 299.5,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "id": "1:3483",
+        "x": 16,
+        "y": 354,
+        "w": 343,
+        "h": 55,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "choice": true,
+        "choiceMark": {
+          "x": 33,
+          "y": 373.5,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "id": "1:3485",
+        "x": 16,
+        "y": 715,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3492",
+        "x": 340,
+        "y": 479,
+        "w": 20,
+        "h": 20,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3498",
+        "x": 16,
+        "y": 712,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3597",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:3502": {
+    "hotspots": [
+      {
+        "id": "1:3506",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:3517",
+        "x": 16,
+        "y": 206,
+        "w": 343,
+        "h": 55,
+        "destination": "1:4040",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3521",
+        "x": 16,
+        "y": 280,
+        "w": 343,
+        "h": 55,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "choice": true,
+        "choiceMark": {
+          "x": 33,
+          "y": 299.5,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "id": "1:3523",
+        "x": 16,
+        "y": 354,
+        "w": 343,
+        "h": 55,
+        "destination": "1:4011",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3526",
+        "x": 16,
+        "y": 715,
+        "w": 344,
+        "h": 40,
+        "destination": "1:4011",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:3530": {
+    "hotspots": [
+      {
+        "id": "1:3534",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "manual-1:3530-3",
+        "destination": "1:3567",
+        "back": false,
+        "url": null,
+        "x": 16,
+        "y": 715,
+        "w": 344,
+        "h": 40
+      }
+    ],
+    "timer": null
+  },
+  "1:3567": {
+    "hotspots": [
+      {
+        "id": "1:3569",
+        "x": 15,
+        "y": 677,
+        "w": 345,
+        "h": 40,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": {
+      "after": 2000,
+      "destination": "1:3573"
+    }
+  },
+  "1:3573": {
+    "hotspots": [],
+    "timer": {
+      "after": 1800,
+      "destination": "1:3155"
+    }
+  },
+  "1:3585": {
+    "hotspots": [],
+    "timer": {
+      "after": 1000,
+      "destination": "1:2947"
+    }
+  },
+  "1:3597": {
+    "hotspots": [],
+    "timer": {
+      "after": 1000,
+      "destination": "1:3155"
+    }
+  },
+  "1:3608": {
+    "hotspots": [
+      {
+        "id": "1:3612",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:3633",
+        "x": 199,
+        "y": 359,
+        "w": 65,
+        "h": 89,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3705",
+        "x": 192,
+        "y": 621.309326171875,
+        "w": 48,
+        "h": 48,
+        "destination": "1:3711",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "manual-1:3608-3",
+        "destination": null,
+        "back": false,
+        "url": null,
+        "x": 111,
+        "y": 359,
+        "w": 65,
+        "h": 89,
+        "attach": true
+      },
+      {
+        "id": "manual-1:3608-4",
+        "destination": "1:3567",
+        "back": false,
+        "url": null,
+        "x": 16,
+        "y": 715,
+        "w": 344,
+        "h": 40
+      }
+    ],
+    "timer": null
+  },
+  "1:3711": {
+    "hotspots": [
+      {
+        "id": "1:3715",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:3810",
+        "x": 325.5,
+        "y": 398,
+        "w": 20,
+        "h": 20,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3813",
+        "x": 111,
+        "y": 450,
+        "w": 65,
+        "h": 89,
+        "destination": "1:3880",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3819",
+        "x": 199,
+        "y": 450,
+        "w": 65,
+        "h": 89,
+        "destination": "1:3608",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3827",
+        "x": 16,
+        "y": 715,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3567",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:3831": {
+    "hotspots": [
+      {
+        "id": "1:3835",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:3855",
+        "x": 155,
+        "y": 393,
+        "w": 20,
+        "h": 20,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3859",
+        "x": 332,
+        "y": 393,
+        "w": 20,
+        "h": 20,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3868",
+        "x": 199,
+        "y": 546,
+        "w": 65,
+        "h": 89,
+        "destination": "1:3608",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3876",
+        "x": 16,
+        "y": 715,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3567",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "manual-1:3831-5",
+        "destination": null,
+        "back": false,
+        "url": null,
+        "x": 111,
+        "y": 546,
+        "w": 65,
+        "h": 89,
+        "attach": true
+      }
+    ],
+    "timer": null
+  },
+  "1:3880": {
+    "hotspots": [
+      {
+        "id": "1:3884",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:3980",
+        "x": 325,
+        "y": 398,
+        "w": 20,
+        "h": 20,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3985",
+        "x": 155,
+        "y": 449,
+        "w": 20,
+        "h": 20,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3989",
+        "x": 332,
+        "y": 449,
+        "w": 20,
+        "h": 20,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:3998",
+        "x": 199,
+        "y": 602,
+        "w": 65,
+        "h": 89,
+        "destination": "1:3608",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:4006",
+        "x": 16,
+        "y": 715,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3567",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "manual-1:3880-6",
+        "destination": null,
+        "back": false,
+        "url": null,
+        "x": 111,
+        "y": 602,
+        "w": 65,
+        "h": 89,
+        "attach": true
+      }
+    ],
+    "timer": null
+  },
+  "1:4011": {
+    "hotspots": [
+      {
+        "id": "1:4015",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:4026",
+        "x": 16,
+        "y": 206,
+        "w": 343,
+        "h": 55,
+        "destination": "1:4040",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:4030",
+        "x": 16,
+        "y": 280,
+        "w": 343,
+        "h": 55,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "choice": true,
+        "choiceMark": {
+          "x": 33,
+          "y": 299.5,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "id": "1:4033",
+        "x": 16,
+        "y": 354,
+        "w": 343,
+        "h": 55,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "choice": true,
+        "choiceMark": {
+          "x": 33,
+          "y": 373.5,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "id": "1:4035",
+        "x": 16,
+        "y": 715,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3530",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:4040": {
+    "hotspots": [
+      {
+        "id": "1:4044",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:4055",
+        "x": 16,
+        "y": 206,
+        "w": 343,
+        "h": 55,
+        "destination": "1:3433",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:4059",
+        "x": 16,
+        "y": 280,
+        "w": 343,
+        "h": 55,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "choice": true,
+        "choiceMark": {
+          "x": 33,
+          "y": 299.5,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "id": "1:4062",
+        "x": 16,
+        "y": 354,
+        "w": 343,
+        "h": 55,
+        "destination": null,
+        "back": false,
+        "url": null,
+        "choice": true,
+        "choiceMark": {
+          "x": 33,
+          "y": 373.5,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "id": "1:4064",
+        "x": 16,
+        "y": 715,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3502",
+        "back": false,
+        "url": null
+      }
+    ],
+    "timer": null
+  },
+  "1:4071": {
+    "hotspots": [
+      {
+        "id": "1:4084",
+        "x": 319,
+        "y": 74.5,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:4097",
+        "x": 16,
+        "y": 210,
+        "w": 165,
+        "h": 52,
+        "destination": "1:2736",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:4104",
+        "x": 197,
+        "y": 210,
+        "w": 165,
+        "h": 52,
+        "destination": "1:1853",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:4112",
+        "x": 321,
+        "y": 283,
+        "w": 41,
+        "h": 17,
+        "destination": "1:2646",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:4116",
+        "x": 34,
+        "y": 441,
+        "w": 309,
+        "h": 40,
+        "destination": "1:3245",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "1:4155",
+        "x": 321,
+        "y": 712,
+        "w": 41,
+        "h": 17,
+        "destination": "1:2246",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "I1:4184;1:4302",
+        "x": 84.5,
+        "y": 983,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2646",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:4184;1:4308",
+        "x": 132.5,
+        "y": 983,
+        "w": 40,
+        "h": 40,
+        "destination": "1:1588",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:4184;1:4311",
+        "x": 180.5,
+        "y": 983,
+        "w": 40,
+        "h": 40,
+        "destination": "1:2337",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "I1:4184;1:4316",
+        "x": 239,
+        "y": 970,
+        "w": 120,
+        "h": 66,
+        "destination": "1:1445",
+        "back": false,
+        "url": null,
+        "pinned": true
+      },
+      {
+        "id": "manual-1:4071-10",
+        "destination": "1:3245",
+        "back": false,
+        "url": null,
+        "x": 34,
+        "y": 641,
+        "w": 309,
+        "h": 40
+      }
+    ],
+    "timer": null
+  },
+  "1:4212": {
+    "hotspots": [
+      {
+        "id": "1:4216",
+        "x": 16,
+        "y": 71,
+        "w": 40,
+        "h": 40,
+        "destination": null,
+        "back": true,
+        "url": null
+      },
+      {
+        "id": "1:4242",
+        "x": 16,
+        "y": 715,
+        "w": 344,
+        "h": 40,
+        "destination": "1:3585",
+        "back": false,
+        "url": null
+      },
+      {
+        "id": "manual-1:4212-2",
+        "destination": null,
+        "back": false,
+        "url": null,
+        "x": 111,
+        "y": 323,
+        "w": 65,
+        "h": 89,
+        "attach": true
+      }
+    ],
+    "timer": null
+  }
+}

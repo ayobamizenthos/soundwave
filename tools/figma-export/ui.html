@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: Inter, -apple-system, "Segoe UI", sans-serif;
+      }
+      body {
+        margin: 0;
+        padding: 20px;
+        font-size: 12px;
+        line-height: 1.5;
+      }
+      h1 {
+        margin: 0 0 4px;
+        font-size: 14px;
+      }
+      p {
+        margin: 0 0 16px;
+        opacity: 0.7;
+      }
+      button {
+        width: 100%;
+        padding: 10px 14px;
+        border: 0;
+        border-radius: 8px;
+        background: #02672d;
+        color: #fff;
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.5;
+        cursor: default;
+      }
+      #status {
+        margin-top: 14px;
+        min-height: 96px;
+        max-height: 140px;
+        overflow-y: auto;
+        white-space: pre-wrap;
+        font-family: "SF Mono", Consolas, monospace;
+        font-size: 11px;
+      }
+      .error {
+        color: #b42318;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Soundwave asset export</h1>
+    <p>Writes images, vectors and reference screens into the local project.</p>
+    <button id="start" type="button">Start export</button>
+    <div id="status">Idle.</div>
+    <script>
+      const start = document.getElementById("start");
+      const status = document.getElementById("status");
+      let jobs = [];
+      let total = 0;
+      let written = 0;
+      let failed = 0;
+
+      function line(text, error) {
+        const span = document.createElement("div");
+        if (error) span.className = "error";
+        span.textContent = text;
+        status.appendChild(span);
+        status.scrollTop = status.scrollHeight;
+      }
+
+      async function upload(job, bytes) {
+        const blob = new Blob([new Uint8Array(bytes)], {
+          type: job.format === "svg" ? "image/svg+xml" : "image/png",
+        });
+        const url =
+          "http://localhost:3001/asset?name=" +
+          encodeURIComponent(job.filename) +
+          "&target=" +
+          encodeURIComponent(job.target);
+        const response = await fetch(url, { method: "POST", body: blob });
+        if (!response.ok) throw new Error("Upload " + response.status);
+      }
+
+      start.addEventListener("click", async () => {
+        start.disabled = true;
+        status.textContent = "";
+        written = 0;
+        failed = 0;
+        try {
+          const response = await fetch("http://localhost:3001/manifest");
+          if (!response.ok) throw new Error("Manifest " + response.status);
+          jobs = await response.json();
+          total = jobs.length;
+          if (!total) {
+            line("Everything is already exported.");
+            start.disabled = false;
+            return;
+          }
+          line("Exporting " + total + " items.");
+          parent.postMessage({ pluginMessage: { type: "export", jobs } }, "*");
+        } catch (error) {
+          line(error.message, true);
+          start.disabled = false;
+        }
+      });
+
+      window.onmessage = async (event) => {
+        const message = event.data.pluginMessage;
+        if (!message) return;
+        if (message.type === "asset") {
+          try {
+            await upload(message.job, message.bytes);
+            written++;
+            line("Saved " + message.job.filename);
+          } catch (error) {
+            failed++;
+            line("Failed " + message.job.filename + ": " + error.message, true);
+          }
+          if (written + failed === total) {
+            line("Done. " + written + " saved, " + failed + " failed.");
+            start.disabled = false;
+          }
+        }
+        if (message.type === "asset-error") {
+          failed++;
+          line("Failed " + message.job.filename + ": " + message.message, true);
+          if (written + failed === total) {
+            line("Done. " + written + " saved, " + failed + " failed.");
+            start.disabled = false;
+          }
+        }
+        if (message.type === "done" && !failed && written < total) {
+          start.disabled = false;
+        }
+      };
+    </script>
+  </body>
+</html>
